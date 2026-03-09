@@ -5,7 +5,7 @@ This repo aims to simplify the build process and setup process for Gecko by usin
 ## Requirement
 
 - vscode
-- Docker Desktop 
+- Docker
 
 ## Notes 
 
@@ -13,6 +13,7 @@ This repo aims to simplify the build process and setup process for Gecko by usin
 `git clone --recurse-submodules <repo_name>` for first clone. If you already
 clone without submodules, grab it by `git submodule update --init --recursive`
 - To build this devcontainer will take a while. Get your popcorn. 
+- For windows, WSL 2 is needed to install Docker 
 
 ## How to build using .devcontainer (platform independent)
 
@@ -21,7 +22,7 @@ First, install Docker desktop and select your Operating System and follow that g
 [Install Docker desktop guide](https://docs.docker.com/desktop/setup/install/linux/)
 
 
-Open the repo inside the Docker Dev container by (on vscode) presss CTRL -> SHIFT -> P to open the menu and click on `Dev Container: Rebulid and Reopen in Container`. This will bulid the environment for you - it's going to take a while.
+Open the repo inside the Docker Dev container by (on vscode) presss CTRL -> SHIFT -> P to open the menu and click on `Dev Container: Rebuild and Reopen in Container`. This will bulid the environment for you - it's going to take a while.
 
 ## Run Gecko Demo
 
